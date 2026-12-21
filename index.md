@@ -39,9 +39,10 @@ The calculation happens on your phone. If you say no, the app uses a default
 location (Leeds, UK), and you can update it any time in Settings.
 
 To show your town's name instead of coordinates, the app asks your phone's
-built-in place-name service once when your location is saved. That service
-sends your coordinates to Google (on Android) or Apple (on iPhone), under their
-own privacy policies. Mizan does not send your location anywhere else.
+built-in place-name service once when your location is saved. It gives that
+service only your approximate location, rounded to about 1 km, which the
+service sends to Google (on Android) or Apple (on iPhone), under their own
+privacy policies. Mizan does not send your location anywhere else.
 
 ## Reminders
 
