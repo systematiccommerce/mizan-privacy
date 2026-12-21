@@ -1,0 +1,94 @@
+---
+title: Mizan privacy policy
+---
+
+# Mizan privacy policy
+
+_Last updated: 21 December 2026_
+
+Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
+what you have missed. It is built so that your information stays with you.
+
+## The short version
+
+- There is no account and no sign-up.
+- Everything you enter stays on your phone.
+- We do not collect, see, sell or share any of your information.
+- There are no ads, no analytics and no tracking.
+
+## What the app keeps on your phone
+
+To work, Mizan saves these on your phone only:
+
+- **Your answers to the setup questions:** your date of birth, gender, when you
+  started praying regularly, and, for women who choose to answer, average period
+  days and births. They are used only to estimate the prayers and fasts you owe.
+- **What you log:** prayers, fasts, Jumu'ah, Tarawih and Eid prayers, prayers and
+  fasts made up, excused days, Quran pages read, and milestones reached.
+- **Your settings:** reminders, prayer time adjustments, and the other choices
+  you make in Settings.
+- **Your location:** the coordinates and town name used for prayer times and the
+  qibla direction.
+
+None of this is sent to us. We have no servers that receive it.
+
+## Location
+
+Mizan asks for your location to work out prayer times and the qibla direction.
+The calculation happens on your phone. If you say no, the app uses a default
+location (Leeds, UK), and you can update it any time in Settings.
+
+To show your town's name instead of coordinates, the app asks your phone's
+built-in place-name service once when your location is saved. That service
+sends your coordinates to Google (on Android) or Apple (on iPhone), under their
+own privacy policies. Mizan does not send your location anywhere else.
+
+## Reminders
+
+Prayer and other reminders are scheduled on your phone by the phone's own
+notification system. No server is involved.
+
+## Backups and moving to a new phone
+
+- **Your phone's own backup:** your Mizan data is included in your phone's
+  regular backup: Android's backup to your Google account, or your iPhone's
+  iCloud backup. These backups are controlled by you and by Google or Apple.
+  You can turn them off in your phone's settings.
+- **Export my data:** Settings → Your data → Export my data creates one file
+  holding everything you have entered. You choose where to send or save it. The
+  file is not encrypted, so keep it somewhere private.
+- **Import from a file** reads such a file back into the app.
+
+## The free month of Premium
+
+To give every new user one free month of Premium, the app saves the date it was
+first opened on your phone. On iPhone it is also saved in the phone's Keychain,
+so that it stays if the app is reinstalled. It is never sent to us.
+
+## Purchases
+
+Subscriptions and tips are paid through the App Store or Google Play. Apple or
+Google handle the payment under their own privacy policies; we never see your
+payment details.
+
+## Deleting your data
+
+- Settings → Delete all data removes everything you have entered. Only the
+  date the app was first opened is kept, so the free month is not restarted.
+- Uninstalling the app removes everything from your phone, apart from that date
+  on iPhone, which stays in the Keychain.
+- Copies in your phone's backups or in files you exported are removed by
+  deleting those backups or files.
+
+## Children
+
+Mizan does not collect information from anyone, including children.
+
+## Changes to this policy
+
+If this policy changes, the new version will be posted here with a new date
+above.
+
+## Contact
+
+Questions about privacy: systematiccommerce@gmail.com
