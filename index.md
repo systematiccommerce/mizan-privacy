@@ -4,7 +4,7 @@ title: Mizan privacy policy
 
 # Mizan privacy policy
 
-_Last updated: 21 December 2026_
+_Last updated: 23 December 2026_
 
 Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
 what you have missed. It is built so that your information stays with you.
@@ -27,7 +27,7 @@ To work, Mizan saves these on your phone only:
   fasts made up, excused days, Quran pages read, and milestones reached.
 - **Your settings:** reminders, prayer time adjustments, and the other choices
   you make in Settings.
-- **Your location:** the coordinates and town name used for prayer times and the
+- **Your location:** the coordinates and area name used for prayer times and the
   qibla direction.
 
 None of this is sent to us. We have no servers that receive it.
@@ -38,7 +38,7 @@ Mizan asks for your location to work out prayer times and the qibla direction.
 The calculation happens on your phone. If you say no, the app uses a default
 location (Leeds, UK), and you can update it any time in Settings.
 
-To show your town's name instead of coordinates, the app asks your phone's
+To show your area's name instead of coordinates, the app asks your phone's
 built-in place-name service once when your location is saved. It gives that
 service only your approximate location, rounded to about 1 km, which the
 service sends to Google (on Android) or Apple (on iPhone), under their own
@@ -48,6 +48,15 @@ privacy policies. Mizan does not send your location anywhere else.
 
 Prayer and other reminders are scheduled on your phone by the phone's own
 notification system. No server is involved.
+
+## Home-screen widgets
+
+If you add Mizan's widgets to your home screen, the app keeps a copy of the
+next week's prayer times, today's ticks and fast, and a few of your numbers
+(such as Qada left) in the phone's storage for widgets, so they can show them
+and count down without the app being open. This copy stays on your phone.
+Ticking a prayer or switching a fast from a widget saves it in the app, on
+your phone, in the same way.
 
 ## Backups and moving to a new phone
 
@@ -74,8 +83,9 @@ payment details.
 
 ## Deleting your data
 
-- Settings → Delete all data removes everything you have entered. Only the
-  date the app was first opened is kept, so the free month is not restarted.
+- Settings → Delete all data removes everything you have entered, and the
+  widgets' copy with it. Only the date the app was first opened is kept, so
+  the free month is not restarted.
 - Uninstalling the app removes everything from your phone, apart from that date
   on iPhone, which stays in the Keychain.
 - Copies in your phone's backups or in files you exported are removed by
