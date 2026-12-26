@@ -4,7 +4,7 @@ title: Mizan privacy policy
 
 # Mizan privacy policy
 
-_Last updated: 23 December 2026_
+_Last updated: 25 December 2026_
 
 Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
 what you have missed. It is built so that your information stays with you.
@@ -24,7 +24,13 @@ To work, Mizan saves these on your phone only:
   started praying regularly, and, for women who choose to answer, average period
   days and births. They are used only to estimate the prayers and fasts you owe.
 - **What you log:** prayers, fasts, Jumu'ah, Tarawih and Eid prayers, prayers and
-  fasts made up, excused days, Quran pages read, and milestones reached.
+  fasts made up, excused days, Quran pages read, adhkar ticked, and milestones
+  reached.
+- **Your nightly reflections, if you use Reflect:** the good deeds you tick,
+  the mistakes you mark as kept away from or slipped, what you were grateful
+  for, your intention for the next day, and your private note. You can lock
+  Reflect with your phone's fingerprint, face or PIN; the phone checks it, and
+  Mizan never sees or keeps your fingerprint, face or PIN.
 - **Your settings:** reminders, prayer time adjustments, and the other choices
   you make in Settings.
 - **Your location:** the coordinates and area name used for prayer times and the
@@ -65,8 +71,10 @@ your phone, in the same way.
   iCloud backup. These backups are controlled by you and by Google or Apple.
   You can turn them off in your phone's settings.
 - **Export my data:** Settings → Your data → Export my data creates one file
-  holding everything you have entered. You choose where to send or save it. The
-  file is not encrypted, so keep it somewhere private.
+  holding everything you have entered, including your reflections and private
+  notes. You choose where to send or save it. The file is not encrypted and the
+  Reflect lock does not cover it, so anyone who opens it can read it. Keep it
+  somewhere private.
 - **Import from a file** reads such a file back into the app.
 
 ## The free month of Premium
