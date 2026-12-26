@@ -4,7 +4,7 @@ title: Mizan privacy policy
 
 # Mizan privacy policy
 
-_Last updated: 25 December 2026_
+_Last updated: 26 December 2026_
 
 Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
 what you have missed. It is built so that your information stays with you.
@@ -49,6 +49,15 @@ built-in place-name service once when your location is saved. It gives that
 service only your approximate location, rounded to about 1 km, which the
 service sends to Google (on Android) or Apple (on iPhone), under their own
 privacy policies. Mizan does not send your location anywhere else.
+
+## Camera
+
+The Qibla page has a camera view that shows the direction of the Kaaba over
+what your phone's camera sees. The phone asks for camera permission the first
+time you choose it, and never before. The picture is only shown on your
+screen while you use that view: it is not recorded, saved, or sent anywhere.
+Mizan never uses the microphone. If you say no, the Dial and Needle views
+still work.
 
 ## Reminders
 
