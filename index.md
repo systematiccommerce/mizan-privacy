@@ -4,7 +4,7 @@ title: Mizan privacy policy
 
 # Mizan privacy policy
 
-_Last updated: 26 December 2026_
+_Last updated: 27 December 2026_
 
 Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
 what you have missed. It is built so that your information stays with you.
@@ -72,6 +72,15 @@ next week's prayer times, today's ticks and fast, and a few of your numbers
 and count down without the app being open. This copy stays on your phone.
 Ticking a prayer or switching a fast from a widget saves it in the app, on
 your phone, in the same way.
+
+## Wear OS watch
+
+If you use Mizan on a Wear OS watch, your phone sends the watch the next
+week's prayer times and today's ticks and fast, so the watch face, tile and
+app can show them. Ticking a prayer on the watch sends that tick back to the
+app on your phone. This goes directly between your phone and your watch.
+When the watch is not near your phone, Google's Wear OS service may carry
+it between them, encrypted. We never see it.
 
 ## Backups and moving to a new phone
 
