@@ -4,7 +4,7 @@ title: Mizan privacy policy
 
 # Mizan privacy policy
 
-_Last updated: 29 December 2026_
+_Last updated: 30 December 2026_
 
 Mizan helps you keep track of your prayers, fasts and Quran reading, and make up
 what you have missed. It is built so that your information stays with you.
@@ -113,6 +113,12 @@ sent to us.
 Subscriptions and tips are paid through the App Store or Google Play. Apple or
 Google handle the payment under their own privacy policies; we never see your
 payment details.
+
+## Updates
+
+On Android, Mizan asks the Google Play Store on your phone whether a newer
+version is available, so it can offer to update. Nothing you have entered goes
+with that question.
 
 ## Deleting your data
 
